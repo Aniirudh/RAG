@@ -1,0 +1,12 @@
+node_modules
+.env
+npm-debug.log*
+
+# Vector store CSV (uncomment to ignore, or keep it tracked)
+# data/bookings_with_vectors.csv
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+

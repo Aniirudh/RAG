@@ -1,0 +1,31 @@
+{
+  "name": "sis-admin-ai",
+  "version": "1.0.0",
+  "description": "Sisters in Sweat AI Admin - RAG-based natural language analytics chatbot for women’s sports community bookings",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "ingest": "node src/ingest.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "sisters-in-sweat",
+    "rag",
+    "analytics",
+    "gemini",
+    "chromadb",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "csv-parse": "^6.1.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
